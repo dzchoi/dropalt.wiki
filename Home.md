@@ -79,3 +79,21 @@ These can be combined to create complex mappings such as Tap/Hold, Modifier cond
   Defines sequential tap behaviors; key1 is sent on the first tap, key2 on the second tap, and so on.
   ```lua
   ```
+
+#### 2.2.3. Assigning keymaps to key slots
+
+  ```lua
+  ```
+
+- **Slot indices**  
+  The PCB is inscribed with LED IDs, which serve as slot indices in the Lua scripts.  
+  These indices are used to assign each keymap or indicator lamp.  
+
+  ![Slot indices](images/slot_indices.png)
+
+- **RGB LEDs**  
+  The keyboard contains a total of **105 RGB LEDs**.  
+  - LEDs **1–67** are located on the key slots.  
+  - LEDs **68–105** represent the underglow lighting.
+
+  ![RGB LEDs](images/rgb_leds.png)
